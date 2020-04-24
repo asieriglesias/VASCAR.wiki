@@ -60,6 +60,9 @@ Este circuito fue diseñado con la intención de medir el voltaje de la batería
 
 Los sensores QTR están conformados por un diodo-led y un fototransistor. El led se ilumina y la luz de este rebota en la superficie, la cual dependiendo de la intensidad de éste será detectado en mayor o menor medida por el fototransistor.
 
+Hicimos uso de 4 de estos para tener mayor precisión y control de estos, y los separamos unos de otros con un espacio de 60 milímetros ya que la cinta que guiaría el camino media 50mm.
+
+![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Esquema%20Sensores.png)
 
 
 
