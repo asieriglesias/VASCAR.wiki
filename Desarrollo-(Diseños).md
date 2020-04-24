@@ -36,7 +36,7 @@ Durante la creación del carro hicimos un total de tres PCBs: para los sensores,
 
 ### Sensores 
 
-La primera PCB se basa en sensores QTR y su función era detectar la línea, hicimos esta placa un total de dos veces, la primera contenía solo 2 sensores QTR, mientras que la segunda contiene 4 para tener mayor precisión.
+La primera PCB se basa en sensores QTR y su función era detectar la línea. Hicimos dos versiones de esta placa. La primera fue una placa con dos sensores separados por 60 mm ya que nuestra línea es de 50 mm. Después de probar este diseño, concluimos que no tenía la suficiente precisión y por ello hicimos la segunda versión, esta vez con cuatro sensores. Estos sensores están separados los unos de los otros por 15 mm y gracias a esto y unos cambios en el programa conseguimos una precisión bastante mejor.
 ![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Sensores.png)
 
 ### Control de batería 
