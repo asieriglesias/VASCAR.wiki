@@ -9,4 +9,5 @@ Para crear este proyecto, hemos automatizado un carro utilizando la tecnología 
 # Requerimientos:
 
 El proyecto es un carro autónomo el cual se moverá siguiendo una línea negra puesta en el suelo. Para leer esta línea, usaremos unos sensores infrarrojos QTR que irán ubicados en la parte de abajo del carro. Además de la línea, usaremos un lector de códigos QR para poder controlar su parada. Haremos que el carro se pare en el QR adecuado mediante una página web a la cual se conectará. Para hacer esta conexión, usaremos una Raspberry Pi 3 que irá en el carro y también controlará el Arduino. 
+
 El Arduino será el encargado de controlar la velocidad y dirección de los motores, los sensores QTR, un botón que usaremos para poner en marcha el carro y unos LEDs que indicarán los diversos estados en los que se puede encontrar el carro.
