@@ -20,6 +20,8 @@ Para poder sujetar la batería  a la plataforma tuvimos que hacerle un soporte q
 
 Una vez que empezamos a montar todo el carro vimos que necesitábamos  un soporte donde poder sujetar el lector QR. Para ello intentamos hacer un tipo de caja donde introduciremos el QR.
 
+![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Soporte%20QR.png)
+
 ### Caja de Led
 
 Por último hicimos una caja para introducir la placa de los led dentro. De esta forma solo se verán los led, el diseño será enganchado mediante bridas al carro.
