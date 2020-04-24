@@ -14,6 +14,8 @@ Las medidas que utilizamos fueron adaptadas desde un carro que vimos en internet
 
 Para poder sujetar la batería  a la plataforma tuvimos que hacerle un soporte que se pudiera atornillar  a la placa de metacrilato, para ello hicimos agujeros compatibles con tornillos de cabeza plana de 2 mm de radio, por otra parte tiene una altura de 2 mm para que no se moviera, y tiene unas dimensiones de 134 x 75 mm.
 
+![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Soporte%20Bater%C3%ADa.png)
+
 ### Soporte de QR 
 
 Una vez que empezamos a montar todo el carro vimos que necesitábamos  un soporte donde poder sujetar el lector QR. Para ello intentamos hacer un tipo de caja donde introduciremos el QR.
