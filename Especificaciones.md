@@ -4,6 +4,7 @@ En este apartado explicaremos detalladamente las diferentes partes que forman es
 
 ### 1. Esquema por Bloques
 
+!VASCAR/Imagenes/Bloques.png
 
 ### 2. Fuente de Alimentación
 
