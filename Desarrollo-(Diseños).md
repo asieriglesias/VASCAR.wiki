@@ -10,7 +10,7 @@ Para la creación del proyecto tuvimos que hacer nuestro propio diseño del carr
 
 Las medidas que utilizamos fueron adaptadas desde un carro que vimos en internet donde cada plancha es de 500 x 400 mm, el carro tiene una altura 980 mm y los tubos tienen un diámetro de 40 mm 
 
-[Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Carro.png)
+![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Carro.png)
 
 ### Soporte de Batería 
 
