@@ -50,3 +50,16 @@ Como se puede apreciar en la figura, cuando uno de los dos sensores centrales  d
 
 Por otro lado una vez que el arduino reciba la orden de parada, habremos llegado a la habitación, se pararan todos los sistema y se encenderá un led el cual nos indicará que el sistema está apagado, para volver a ejecutar el programa tendremos que elegir una habitación y pulsar el botón de arranque.
 
+## Esquemas
+
+### Divisor de tensión: 
+
+Este circuito fue diseñado con la intención de medir el voltaje de la batería. La batería tiene un voltaje que varía entre 30 y 42 voltios, por lo que para medir esto hicimos un divisor de tensión que tendría un voltaje de salida equivalente en todo momento, para enviarlo al arduino y que este lo detecta correctamente. El voltaje con la batería completamente llena, sería de 5 voltios y con la batería descargada serían 3.5 voltios.
+
+### Sensores  QTR: 
+
+Los sensores QTR están conformados por un diodo-led y un fototransistor. El led se ilumina y la luz de este rebota en la superficie, la cual dependiendo de la intensidad de éste será detectado en mayor o menor medida por el fototransistor.
+
+
+
+
