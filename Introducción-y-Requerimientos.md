@@ -1,10 +1,10 @@
 # Introducción:
 
-### Este proyecto a sido desarrollado por alumnos de Mantenimiento Electrónico de Don Bosco. La idea es crear una plataforma customizable y autónoma para poder cumplir diversas funciones. Como plataforma, en este proyecto usaremos un carro el cual hemos automatizado.
+Este proyecto a sido desarrollado por alumnos de Mantenimiento Electrónico de Don Bosco. La idea es crear una plataforma customizable y autónoma para poder cumplir diversas funciones. Como plataforma, en este proyecto usaremos un carro el cual hemos automatizado.
 
-### En este proyecto hemos usado diferentes tecnologías, como son la comunicación mediante internet con la raspberry o traspasar los datos que recibamos en la raspberry mediante comunicación serial al arduino. 
+En este proyecto hemos usado diferentes tecnologías, como son la comunicación mediante internet con la raspberry o traspasar los datos que recibamos en la raspberry mediante comunicación serial al arduino. 
 
-### Para crear este proyecto, hemos automatizado un carro utilizando la tecnología de arduino y raspberry pi. Mediante estas tecnologías, recogeremos los datos que se manden desde la página web y enviaremos el carro al lugar indicado. Además, hemos utilizado motores de hoverboard y unos controladores para el movimiento correcto del carro. 
+Para crear este proyecto, hemos automatizado un carro utilizando la tecnología de arduino y raspberry pi. Mediante estas tecnologías, recogeremos los datos que se manden desde la página web y enviaremos el carro al lugar indicado. Además, hemos utilizado motores de hoverboard y unos controladores para el movimiento correcto del carro. 
 
 # Requerimientos:
 
