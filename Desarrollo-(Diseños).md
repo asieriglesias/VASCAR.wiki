@@ -21,4 +21,5 @@ Una vez que empezamos a montar todo el carro vimos que necesitábamos  un soport
 ### Caja de Led
 
 Por último hicimos una caja para introducir la placa de los led dentro. De esta forma solo se verán los led, el diseño será enganchado mediante bridas al carro.
-  
+
+![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Caja%20Leds.png)
