@@ -10,6 +10,8 @@ Para la creación del proyecto tuvimos que hacer nuestro propio diseño del carr
 
 Las medidas que utilizamos fueron adaptadas desde un carro que vimos en internet donde cada plancha es de 500 x 400 mm, el carro tiene una altura 980 mm y los tubos tienen un diámetro de 40 mm 
 
+[Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Carro.png)
+
 ### Soporte de Batería 
 
 Para poder sujetar la batería  a la plataforma tuvimos que hacerle un soporte que se pudiera atornillar  a la placa de metacrilato, para ello hicimos agujeros compatibles con tornillos de cabeza plana de 2 mm de radio, por otra parte tiene una altura de 2 mm para que no se moviera, y tiene unas dimensiones de 134 x 75 mm.
