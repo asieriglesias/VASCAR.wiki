@@ -1,9 +1,9 @@
 # VASCAR
 
-# Índice:
-## Introducción:	
-## Requerimientos:	
-## Especificaciones:	
+# Contenidos:
+## Introducción	
+## Requerimientos	
+## Especificaciones	
 ### Hardware del Proyecto	
 ### Esquema por Bloques	
 ### Fuente de Alimentación	
