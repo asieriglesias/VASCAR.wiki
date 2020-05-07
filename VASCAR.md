@@ -204,13 +204,13 @@ Hicimos uso de 4 de estos para tener mayor precisión y control de estos, y los 
 
 ![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Esquema%20Sensores.png)
 
-## Puesta a punto
+# Puesta a punto
 
 Durante el proceso del montaje del carro una de las primeras cosas que hicimos fue crear un prototipo, mediante este prototipo podríamos ver los valores más óptimos para nuestro programa de arduino además de un control de los sensores y control de la velocidad de las ruedas. 
 
 Una vez haber definido los parámetros pasamos a traspasar todos los componentes a otra placa de metacrilato que esta sería colocada posteriormente en el carro y de esta forma tan solo nos quedaría algunos últimos retoques. 
 
-## Futuras mejoras 
+# Futuras mejoras 
 
 Mediante este apartado explicaremos cambios importantes que habría que realizar para tener una mejor funcionalidad del proyecto.  
 
@@ -226,7 +226,7 @@ Otra de las mejoras a implementar sería la sustitución de los motores debido a
 
 Inicialmente teníamos pensado usar un sistema de ultrasonidos para detectar los alrededores del carro y que este se detuviese en el caso de que hubiera algún obstáculo. Aunque no lo metimos aún pensamos que es una buena aplicación para el proyecto ya que aporta una medida de seguridad.
 
-## Conclusiones 
+# Conclusiones 
 
 En conclusión, nos gustaría decir que, a pesar de ser un desafío ambicioso, ha sido gratificante para todos trabajar en este proyecto. Nos ha aportado conocimientos que hemos obtenido unos de otros.
 
