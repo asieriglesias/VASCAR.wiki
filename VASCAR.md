@@ -31,7 +31,7 @@
 ## Referencias	
 
 
-#Introducción
+# Introducción
 
 Este proyecto a sido desarrollado por alumnos de Mantenimiento Electrónico de Don Bosco. La idea es crear una plataforma customizable y autónoma para poder cumplir diversas funciones. 
 
