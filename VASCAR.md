@@ -192,6 +192,8 @@ Por otro lado una vez que el arduino reciba la orden de parada, habremos llegado
 
 Este circuito fue diseñado con la intención de medir el voltaje de la batería. La batería tiene un voltaje que varía entre 30 y 42 voltios, por lo que para medir esto hicimos un divisor de tensión que tendría un voltaje de salida equivalente en todo momento, para enviarlo al arduino y que este lo detecta correctamente. El voltaje con la batería completamente llena, sería de 5 voltios y con la batería descargada serían 3.5 voltios.
 
+![Arduino](https://github.com/asieriglesias/VASCAR/blob/master/Imagenes/Divisor%20de%20Tensi%C3%B3n.png)
+
 ### Sensores  QTR: 
 
 Los sensores QTR están conformados por un diodo-led y un fototransistor. El led se ilumina y la luz de este rebota en la superficie, la cual dependiendo de la intensidad de éste será detectado en mayor o menor medida por el fototransistor.
