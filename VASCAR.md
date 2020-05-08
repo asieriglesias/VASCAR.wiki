@@ -1,5 +1,6 @@
 # Contenidos:
 ## Introducción	
+## Funcionamiento
 ## Requerimientos	
 ## Especificaciones	
 ### Hardware del Proyecto	
@@ -36,6 +37,16 @@
 Este proyecto a sido desarrollado por alumnos de Mantenimiento Electrónico de Don Bosco. La idea es crear una plataforma customizable y autónoma para poder cumplir diversas funciones. 
 
 El proyecto consiste de un carro metálico el cual hemos automatizado para que mediante una página web podamos enviarlo a diferentes puntos. Estos puntos serán códigos QR ubicados al lado de una línea negra la cual seguirá el carro. Los códigos los leerá usando un lector de códigos QR ubicado en la parte de abajo y esta información pasará a una Raspberry la cual comparará el valor de la lectura con la página web utilizando un programa de python y, si ambos valores coinciden, mandará una señal a un Arduino que parará los motores del carro. El carro se moverá usando unos motores de Hoverboard alimentados por una batería de 36 V y seguirá una línea negra ubicada en el suelo utilizando unos sensores infrarrojos.
+
+# Funcionamiento 
+
+Lo primero que hacemos al llegar al carro es encender el interruptor e iniciar la Raspberry. Aquí, accederemos a la consola del sistema e iniciaremos el programa de python llamado programa Raspberry. Una vez dentro, tendremos un menú en el que nos aparecerán los dispositivos USB que tenemos conectados y ahí elegiremos el lector de códigos QR. Después de elegir el dispositivo tenemos que proporcionar acceso exclusivo que haremos introduciendo un 1. De esta manera la configuración de la Raspberry estará lista para acceder a la página web y enviar el carro al lugar deseado.
+
+Tras configurar la Raspberry, iremos a internet y entraremos en nuestra página web. Una vez allí, seleccionaremos el lugar al que queremos que vaya el carro. Esta información se pasará a la Raspberry mediante una API y comparará la lectura del lector de códigos QR con lo que reciba de la web. 
+	
+El siguiente paso será pulsar el botón de la parte de arriba del carro para iniciar su movimiento. Al hacer esto, el carro empezará a moverse y los LEDs de la parte superior pasarán de azul a blanco para indicar que está en movimiento. El carro seguirá la línea negra del suelo mediante unos sensores infrarrojos que detectarán la línea y harán que el carro siga recto. Seguirá esta línea hasta que el lector de códigos QR detecte el código que coincida con la información de la página web y, cuando esto suceda, la Raspberry enviará una orden al arduino mediante una conexión serie que hará que pare los motores y cambie los LEDs a azul indicando que está parado. 
+
+Por último, si queremos seguir utilizando el carro, volveremos a la página web, indicaremos una nueva ubicación y pulsaremos el botón de la parte superior. Para más información, los programas se encuentran el la parte de código de este proyecto.
 
 # Especificaciones
 
