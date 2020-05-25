@@ -40,7 +40,7 @@ El proyecto consiste de un carro metálico el cual hemos automatizado para que m
 
 # Funcionamiento 
 
-Lo primero que hacemos al llegar al carro es encender el interruptor e iniciar la Raspberry. Aquí, accederemos a la consola del sistema e iniciaremos el programa de python llamado programa Raspberry. Una vez dentro, tendremos un menú en el que nos aparecerán los dispositivos USB que tenemos conectados y ahí elegiremos el lector de códigos QR. Después de elegir el dispositivo tenemos que proporcionar acceso exclusivo que haremos introduciendo un 1. De esta manera la configuración de la Raspberry estará lista para acceder a la página web y enviar el carro al lugar deseado.
+Lo primero que hacemos al llegar al carro es encender el interruptor e iniciar la Raspberry. Al encender la Raspberry, el programa de python se iniciará automáticamente, buscará el dispositivo que queremos usar (en este caso el lector de códigos QR) y hará que este solo pueda usarse en el programa. Para que este proceso se realice correctamente, debemos conectar el dispositivo antes de encender la Raspberry y cuando esté encendida debemos asegurarnos de que el servidor esté en funcionamiento.
 
 Tras configurar la Raspberry, iremos a internet y entraremos en nuestra página web. Una vez allí, seleccionaremos el lugar al que queremos que vaya el carro. Esta información se pasará a la Raspberry mediante una API y comparará la lectura del lector de códigos QR con lo que reciba de la web. 
 	
