@@ -218,7 +218,8 @@ Hicimos uso de 4 de estos para tener mayor precisión y control de estos, y los 
 # Puesta a punto
 
 En este punto explicaremos el proceso que hemos seguido para el montaje de este proyecto. Como en todo proyecto, empezamos por recaudar la información necesaria para saber con que material íbamos a trabajar y cómo funcionaba cada componente. 
-Una vez hecho eso empezamos a crear una maqueta con la que trabajar hasta que nos llegara el carro, esta maqueta fue una placa de metacrilato en la cual tuvimos que hacer  agujeros y cortes. En esta maqueta probamos principalmente los motores, controladores y batería. 
+
+Una vez hecho eso empezamos a crear una maqueta con la que trabajar hasta que nos llegara el carro, esta maqueta fue una placa de metacrilato en la cual tuvimos que hacer  agujeros y cortes. En esta maqueta probamos principalmente los motores, controladores y batería. Para ello tuvimos que ir haciendo varias pruebas debido a la poca información que teníamos de las placas. Lo primero que hicimos fue medir cada pin de la placa. Tras descubrir los pines de alimentación empezamos a hacer pruebas conectando la rueda y buscando cual era el pin encargado de regular la velocidad, tras eso buscamos el pin para el control de dirección y conectamos cada pin a una de las salidas del arduino.
  
 Después de esto, comenzamos a diseñar los sensores QTR y empezamos a desarrollar el programa de python que iría en la raspberry. Cuando diseñamos los sensores QTR y comprobamos que las simulaciones daban buenos resultados, imprimimos la PCB e hicimos varias pruebas para comprobar que los sensores daban los valores correctos. Una vez hecho esto, probamos los sensores con un programa de Arduino y conseguimos controlar la velocidad de éstos usando los sensores.
  
@@ -226,16 +227,9 @@ En la parte del programa de Raspberry, primero se hizo un programa para enviar i
 
 Una vez que nos llegó el carro, creamos una nueva placa de metacrilato en la que hicimos nuevas medidas para poder poner todos los componentes de una forma ordenada. Tras instalar todos los componentes empezamos a hacer pruebas para que todo funcionara correctamente juntando todas las pruebas individuales que habíamos hecho hasta ahora. Cuando comprobamos que todo funcionaba correctamente, nos centramos en dejar el proyecto con un aspecto más presentable y lo dimos por finalizado.
 
-
-
 # Futuras mejoras 
 
-En este punto explicaremos el proceso que hemos seguido para el montaje de este proyecto, como todo proyecto tuvimos que recaudar la información necesaria para saber con el material íbamos a trabajar. 
-
-Una vez hecho eso empezamos a crear una maqueta con la que trabajar hasta que nos llegara el carro, esta maqueta fue una placa de metacrilato en la cual tuvimos que hacer  agujeros y cortes. En esta maqueta probamos principalmente los motores, controladores y batería. Después de esto, comenzamos a diseñar los sensores QTR y empezamos a desarrollar el programa de python que iría en la raspberry.
-
-Cuando tuvimos el carro, traspasamos el metacrilato al carro e instalamos todas las partes. Tras instalar todos los componentes empezamos a hacer pruebas para que todo funcionara correctamente.
- 
+Mediante este apartado explicaremos cambios importantes que habría que realizar para tener una mejor funcionalidad del proyecto.  
 
 ### Sensores CCD
 
